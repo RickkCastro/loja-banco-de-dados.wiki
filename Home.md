@@ -1,5 +1,5 @@
 # Como utilizar 
-O sistema funciona de forma simples, adicionando, modificando e excluindo produtos. Através de processos (Clique no menu processos), que são eles:
+O sistema funciona de forma simples, adicionando, modificando e excluindo produtos. Através de processos, que são eles:
 ### Consultar
 1. Digite o código do produto buscado na área (Procurar Produto).
 2. Acesse o menu processos e clique em consultar.
