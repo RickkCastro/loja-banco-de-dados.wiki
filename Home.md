@@ -9,8 +9,8 @@ O sistema funciona de forma simples, adicionando, modificando e excluindo produt
 2. Ao limpar, o sistema criará um espaço para um novo produto.
 3. Adicione as informações correspondente, acesse o menu processos e clique em adicionar.
 ### Excluir
-1. Para excluir um item digite o código do produto na área (Procurar Produto), acesse o menu processos e clique em consultar.
+1. Para excluir um item, digite o código do produto na área (Procurar Produto), acesse o menu processos e clique em consultar.
 2. Depois acesse o menu processos e clique em excluir, um aviso aparecerá e após confirmado o produto será excluído.
 ### Limpar
-1. Ao acessar o menu processos e clicar em limpar, as abas (Nome, Marca, Preço, Quantidade em estoque, Quantidade mínima) serão limpas e o sistema criará espaço para um novo produto.
+1. Ao acessar o menu processos e clicar em limpar, as abas (Nome, Marca, Preço, Quantidade em estoque, Quantidade mínima) serão limpas e o sistema criará espaço para um novo produto ser adicionado.
 
