@@ -5,7 +5,7 @@ O sistema funciona de forma simples, adicionando, modificando e excluindo produt
 2. Acesse o menu processos e clique em consultar.
 3. As informações do produto apareceram nas abas (Nome, Marca, Preço, Quantidade em estoque, Quantidade mínima).
 ### Adicionar
-1. Caso as abas (Nome, Marca, Preço, Quantidade em estoque, Quantidade mínima), acesse o menu processos e clique em limpar.
+1. Caso as abas (Nome, Marca, Preço, Quantidade em estoque, Quantidade mínima) estejam preenchidas, acesse o menu processos e clique em limpar.
 2. Ao limpar, o sistema criará um espaço para um novo produto.
 3. Adicione as informações correspondente, acesse o menu e clique em adicionar.
 ### Excluir
